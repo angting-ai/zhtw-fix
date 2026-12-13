@@ -9,6 +9,7 @@ If your zh-TW (Traditional Chinese, Taiwan) localization contains Mainland-China
 | 項目 | 價 |
 |---|---|
 | 商店頁（App Store／Google Play／Steam）用語清單 Store-page wording list | **免費 Free**（2026-12-13 起：機器產生、未經人工審，附在第一封信裡 — machine-generated, not human-reviewed, included in my first email） |
+| 整段商店描述改好版（可直接貼上）Corrected full store description, ready to paste | **免費 Free**：你回信說 yes 才做 — only if you reply yes |
 | 商店頁完整三欄表（原文｜建議｜理由，AI 逐句判讀）Full store-page table with reasons | US$30 |
 | 介面字串 | 每 500 句 US$80 |
 | 網站繁中頁（pricing 等一頁）Website zh-TW page, one page | **免費 Free**：兩欄表（原文｜建議），先問你要不要才做 — two-column table, only if you say yes |
